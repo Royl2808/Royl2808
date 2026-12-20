@@ -1,16 +1,21 @@
-## Hi there 👋
+# Hi, I'm Roy Lechtig 👋
 
-<!--
-**Royl2808/Royl2808** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Backend / Full-Stack developer and recent B.Sc. Computer Science graduate (GPA 88), based in central Israel.
 
-Here are some ideas to get you started:
+## What I build with
+- **Backend:** Java (Spring Boot), Python (FastAPI), Node.js — REST APIs, JWT authentication, SQL
+- **AI automation:** n8n workflows, RAG pipelines, NLP integration
+- **Frontend:** React, TypeScript (basic)
+- **Tools:** Docker, Git, Linux
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Highlights
+- Information Security 100 · Systems Programming in C 100 · Machine Learning 99 · Algorithms 93 · Data Structures 88
+- **[Just A.S.K](https://github.com/Royl2808/just-A.S.K-Project)** — full-stack final project: community hazard-reporting platform (React, Node.js/Express, MongoDB, JWT, Socket.io) with a live demo
+- Built a student community platform with AI automation (n8n)
+- Built a secure equipment-ordering web app with JWT-secured REST APIs
+- Built an AI WhatsApp assistant with RAG at a hackathon
+
+## Currently
+Looking for my first Backend / Full-Stack role. Open to hybrid positions in central Israel.
+
+📧 roylechtig@gmail.com
