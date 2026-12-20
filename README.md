@@ -1,6 +1,6 @@
 # Hi, I'm Roy Lechtig 👋
 
-Backend / Full-Stack developer and recent B.Sc. Computer Science graduate (GPA 88), based in central Israel.
+Backend / Full-Stack developer and recent B.Sc. Computer Science graduate (GPA 87+), based in central Israel.
 
 ## What I build with
 - **Backend:** Java (Spring Boot), Python (FastAPI), Node.js — REST APIs, JWT authentication, SQL
@@ -10,8 +10,7 @@ Backend / Full-Stack developer and recent B.Sc. Computer Science graduate (GPA 8
 
 ## Highlights
 - Information Security 100 · Systems Programming in C 100 · Machine Learning 99 · Algorithms 93 · Data Structures 88
-- **[Just A.S.K](https://github.com/Royl2808/just-A.S.K-Project)** — full-stack final project: community hazard-reporting platform (React, Node.js/Express, MongoDB, JWT, Socket.io) with a live demo
-- Built a student community platform with AI automation (n8n)
+- **[Just A.S.K](https://github.com/Royl2808/just-A.S.K-Project)** — B.Sc. final project (with Itamar Ahronovich): a student community platform with a Q&A forum with automatic NLP tagging, an industry job board, study-material sharing, a second-hand marketplace and private messaging — plus a RAG-powered AI agent that answers questions from the college's official regulations. Built with React (Vite), FastAPI, MongoDB, n8n and the Google Gemini API, with JWT authentication and security hardening (Bcrypt password hashing, IDOR prevention, mass-assignment protection).
 - Built a secure equipment-ordering web app with JWT-secured REST APIs
 - Built an AI WhatsApp assistant with RAG at a hackathon
 
