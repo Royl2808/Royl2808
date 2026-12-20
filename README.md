@@ -15,6 +15,6 @@ Backend / Full-Stack developer and recent B.Sc. Computer Science graduate (GPA 8
 - Built an AI WhatsApp assistant with RAG at a hackathon
 
 ## Currently
-Looking for my first Backend / Full-Stack role. Open to hybrid\full positions in central Israel.
+Looking for my first Backend / Full-Stack role. Open to hybrid / full positions in central Israel.
 
 📧 roylechtig@gmail.com
